@@ -1,0 +1,41 @@
+{
+  "bean": {
+    "folder": "raw/bean",
+    "class_map": {
+      "angular_leaf_spot": "Bean_AngularLeafSpot",
+      "bean_rust": "Bean_BeanRust",
+      "healthy": "Bean_Healthy"
+    }
+  },
+  "groundnut": {
+    "folder": "raw/groundnut",
+    "class_map": {
+      "early_leaf_spot": "Groundnut_EarlyLeafSpot",
+      "early_leaf_spot_1": "Groundnut_EarlyLeafSpot",
+      "late leaf spot": "Groundnut_LateLeafSpot",
+      "late_leaf_spot_1": "Groundnut_LateLeafSpot",
+      "early_rust_1": "Groundnut_EarlyRust",
+      "rust": "Groundnut_Rust",
+      "rust_1": "Groundnut_Rust",
+      "nutrition deficiency": "Groundnut_NutritionDeficiency",
+      "nutrition_deficiency_1": "Groundnut_NutritionDeficiency",
+      "healthy leaf": "Groundnut_Healthy",
+      "healthy_leaf_1": "Groundnut_Healthy"
+    }
+  },
+  "soybean": {
+    "folder": "raw/soybean",
+    "class_map": {
+      "bacterial_blight": "Soybean_BacterialBlight",
+      "brown_spot": "Soybean_BrownSpot",
+      "crestamento": "Soybean_Crestamento",
+      "ferrugen": "Soybean_Rust",
+      "Mossaic Virus": "Soybean_MosaicVirus",
+      "powdery_mildew": "Soybean_PowderyMildew",
+      "septoria": "Soybean_Septoria",
+      "Southern blight": "Soybean_SouthernBlight",
+      "Sudden Death Syndrone": "Soybean_SuddenDeathSyndrome",
+      "Yellow Mosaic": "Soybean_YellowMosaic"
+    }
+  }
+}

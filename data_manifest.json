@@ -1,0 +1,61 @@
+{
+  "hash_method": "dHash (64-bit difference hash, Pillow+numpy, clustered within class)",
+  "near_duplicate_hamming_threshold": 5,
+  "sources": {
+    "bean": {
+      "source": "bean",
+      "total_seen": 1167,
+      "unmapped": 0,
+      "exact_duplicates": 0,
+      "unreadable": 1,
+      "near_duplicates": 0,
+      "final_count": 1166
+    },
+    "groundnut": {
+      "source": "groundnut",
+      "total_seen": 13418,
+      "unmapped": 0,
+      "exact_duplicates": 9,
+      "unreadable": 0,
+      "near_duplicates": 1368,
+      "final_count": 12041
+    },
+    "soybean": {
+      "source": "soybean",
+      "total_seen": 701,
+      "unmapped": 0,
+      "exact_duplicates": 0,
+      "unreadable": 0,
+      "near_duplicates": 335,
+      "final_count": 366
+    }
+  },
+  "total_final_images": 13573,
+  "archives": {
+    "Bean Leaves Dataset.zip": {
+      "sha256": "917db84c778c56bb24d0c9b5fbc1bc6c4d63ca7a096775a890dc0d65bf52cc46",
+      "kaggle_dataset_id": 2581570,
+      "kaggle_version_id": 4401606,
+      "downloaded": "2026-07-30"
+    },
+    "Groundnut Leave Dataset.zip": {
+      "sha256": "965c16fc53cba4a0d4d94a9a49ea357338e11f429e3e0ebaf2214ab0cf1b062f",
+      "kaggle_dataset_id": 3765048,
+      "kaggle_version_id": 6511618,
+      "downloaded": "2026-07-30"
+    },
+    "Soybean Leaves Dataset.zip": {
+      "sha256": "d728161acb1f684b9f2bdcc4dcf11947c52747f62c132fa51ddf191a078d8725",
+      "kaggle_dataset_id": 3534886,
+      "kaggle_version_id": 6161672,
+      "downloaded": "2026-07-30"
+    }
+  },
+  "excluded_classes_min_size_15": [
+    "Soybean_MosaicVirus",
+    "Soybean_Crestamento",
+    "Soybean_Septoria",
+    "Soybean_Rust",
+    "Soybean_SouthernBlight"
+  ]
+}

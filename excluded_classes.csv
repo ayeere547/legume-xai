@@ -1,0 +1,6 @@
+source,class,images_after_dedup,reason
+soybean,Soybean_MosaicVirus,4,fewer than 15 images (minimum-class-size rule)
+soybean,Soybean_Crestamento,5,fewer than 15 images (minimum-class-size rule)
+soybean,Soybean_Septoria,11,fewer than 15 images (minimum-class-size rule)
+soybean,Soybean_Rust,12,fewer than 15 images (minimum-class-size rule)
+soybean,Soybean_SouthernBlight,13,fewer than 15 images (minimum-class-size rule)

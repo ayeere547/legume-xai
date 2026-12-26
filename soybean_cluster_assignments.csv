@@ -1,0 +1,367 @@
+source,controlled_class,path,cluster_id
+soybean,Soybean_MosaicVirus,raw/soybean/Mossaic Virus/DSC_0114.jpg,soybean_Soybean_MosaicVirus_cluster_1
+soybean,Soybean_MosaicVirus,raw/soybean/Mossaic Virus/DSC_0127.jpg,soybean_Soybean_MosaicVirus_cluster_2
+soybean,Soybean_MosaicVirus,raw/soybean/Mossaic Virus/DSC_0129.jpg,soybean_Soybean_MosaicVirus_cluster_3
+soybean,Soybean_MosaicVirus,raw/soybean/Mossaic Virus/DSC_0130.jpg,soybean_Soybean_MosaicVirus_cluster_4
+soybean,Soybean_SouthernBlight,raw/soybean/Southern blight/DSC_0023.jpg,soybean_Soybean_SouthernBlight_cluster_1
+soybean,Soybean_SouthernBlight,raw/soybean/Southern blight/DSC_0024.jpg,soybean_Soybean_SouthernBlight_cluster_2
+soybean,Soybean_SouthernBlight,raw/soybean/Southern blight/DSC_0025.jpg,soybean_Soybean_SouthernBlight_cluster_3
+soybean,Soybean_SouthernBlight,raw/soybean/Southern blight/DSC_0026.jpg,soybean_Soybean_SouthernBlight_cluster_4
+soybean,Soybean_SouthernBlight,raw/soybean/Southern blight/DSC_0028.jpg,soybean_Soybean_SouthernBlight_cluster_5
+soybean,Soybean_SouthernBlight,raw/soybean/Southern blight/DSC_0029 (2).jpg,soybean_Soybean_SouthernBlight_cluster_6
+soybean,Soybean_SouthernBlight,raw/soybean/Southern blight/DSC_0033.jpg,soybean_Soybean_SouthernBlight_cluster_7
+soybean,Soybean_SouthernBlight,raw/soybean/Southern blight/DSC_0043.jpg,soybean_Soybean_SouthernBlight_cluster_8
+soybean,Soybean_SouthernBlight,raw/soybean/Southern blight/DSC_0044.jpg,soybean_Soybean_SouthernBlight_cluster_9
+soybean,Soybean_SouthernBlight,raw/soybean/Southern blight/DSC_0047.jpg,soybean_Soybean_SouthernBlight_cluster_10
+soybean,Soybean_SouthernBlight,raw/soybean/Southern blight/DSC_0054.jpg,soybean_Soybean_SouthernBlight_cluster_11
+soybean,Soybean_SouthernBlight,raw/soybean/Southern blight/DSC_0059.jpg,soybean_Soybean_SouthernBlight_cluster_12
+soybean,Soybean_SouthernBlight,raw/soybean/Southern blight/DSC_0122.jpg,soybean_Soybean_SouthernBlight_cluster_13
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (1).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_1
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (10).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_2
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (100).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_3
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (101).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_4
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (102).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_5
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (103).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_6
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (104).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_7
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (105).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_8
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (106).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_9
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (107).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_10
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (108).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_11
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (109).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_12
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (11).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_13
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (110).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_14
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (12).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_15
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (13).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_16
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (14).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_17
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (15).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_18
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (16).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_19
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (17).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_20
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (18).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_21
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (19).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_22
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (2).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_23
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (20).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_24
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (21).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_25
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (22).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_26
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (23).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_27
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (24).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_28
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (25).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_29
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (26).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_30
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (27).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_31
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (28).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_32
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (29).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_33
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (3).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_34
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (30).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_35
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (31).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_36
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (32).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_37
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (33).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_38
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (34).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_39
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (35).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_40
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (36).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_41
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (37).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_42
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (38).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_43
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (39).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_44
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (4).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_45
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (40).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_46
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (41).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_47
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (42).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_48
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (43).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_49
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (44).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_50
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (45).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_51
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (46).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_52
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (47).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_53
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (48).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_54
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (49).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_55
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (5).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_56
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (50).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_57
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (51).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_58
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (52).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_59
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (53).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_60
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (54).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_61
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (55).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_62
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (56).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_63
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (57).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_64
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (58).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_65
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (59).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_66
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (6).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_67
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (60).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_68
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (61).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_69
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (62).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_70
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (63).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_71
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (64).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_72
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (65).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_73
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (66).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_74
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (67).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_75
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (68).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_76
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (69).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_77
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (7).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_78
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (70).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_79
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (71).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_80
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (72).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_81
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (73).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_82
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (74).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_83
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (75).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_84
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (76).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_85
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (77).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_86
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (78).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_87
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (79).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_88
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (8).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_89
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (80).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_90
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (81).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_91
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (82).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_92
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (83).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_93
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (84).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_94
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (85).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_95
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (86).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_96
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (87).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_97
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (88).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_98
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (89).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_99
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (9).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_100
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (90).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_101
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (91).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_102
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (92).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_103
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (93).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_104
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (94).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_105
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (95).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_106
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (96).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_107
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (97).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_108
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (98).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_109
+soybean,Soybean_SuddenDeathSyndrome,raw/soybean/Sudden Death Syndrone/Sudden DS (99).jpg,soybean_Soybean_SuddenDeathSyndrome_cluster_110
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (1).jpg,soybean_Soybean_YellowMosaic_cluster_1
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (10).jpg,soybean_Soybean_YellowMosaic_cluster_2
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (100).jpg,soybean_Soybean_YellowMosaic_cluster_3
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (101).jpg,soybean_Soybean_YellowMosaic_cluster_4
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (102).jpg,soybean_Soybean_YellowMosaic_cluster_5
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (103).jpg,soybean_Soybean_YellowMosaic_cluster_6
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (104).jpg,soybean_Soybean_YellowMosaic_cluster_7
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (105).jpg,soybean_Soybean_YellowMosaic_cluster_8
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (106).jpg,soybean_Soybean_YellowMosaic_cluster_9
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (107).jpg,soybean_Soybean_YellowMosaic_cluster_10
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (108).jpg,soybean_Soybean_YellowMosaic_cluster_11
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (109).jpg,soybean_Soybean_YellowMosaic_cluster_12
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (11).jpg,soybean_Soybean_YellowMosaic_cluster_13
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (110).jpg,soybean_Soybean_YellowMosaic_cluster_14
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (12).jpg,soybean_Soybean_YellowMosaic_cluster_15
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (13).jpg,soybean_Soybean_YellowMosaic_cluster_16
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (14).jpg,soybean_Soybean_YellowMosaic_cluster_17
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (15).jpg,soybean_Soybean_YellowMosaic_cluster_18
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (16).jpg,soybean_Soybean_YellowMosaic_cluster_19
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (17).jpg,soybean_Soybean_YellowMosaic_cluster_20
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (18).jpg,soybean_Soybean_YellowMosaic_cluster_21
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (19).jpg,soybean_Soybean_YellowMosaic_cluster_22
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (2).jpg,soybean_Soybean_YellowMosaic_cluster_23
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (20).jpg,soybean_Soybean_YellowMosaic_cluster_24
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (21).jpg,soybean_Soybean_YellowMosaic_cluster_25
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (22).jpg,soybean_Soybean_YellowMosaic_cluster_26
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (23).jpg,soybean_Soybean_YellowMosaic_cluster_27
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (24).jpg,soybean_Soybean_YellowMosaic_cluster_28
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (25).jpg,soybean_Soybean_YellowMosaic_cluster_29
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (26).jpg,soybean_Soybean_YellowMosaic_cluster_30
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (27).jpg,soybean_Soybean_YellowMosaic_cluster_31
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (28).jpg,soybean_Soybean_YellowMosaic_cluster_32
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (29).jpg,soybean_Soybean_YellowMosaic_cluster_33
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (3).jpg,soybean_Soybean_YellowMosaic_cluster_34
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (30).jpg,soybean_Soybean_YellowMosaic_cluster_35
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (31).jpg,soybean_Soybean_YellowMosaic_cluster_36
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (32).jpg,soybean_Soybean_YellowMosaic_cluster_37
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (33).jpg,soybean_Soybean_YellowMosaic_cluster_38
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (34).jpg,soybean_Soybean_YellowMosaic_cluster_39
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (35).jpg,soybean_Soybean_YellowMosaic_cluster_40
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (36).jpg,soybean_Soybean_YellowMosaic_cluster_41
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (37).jpg,soybean_Soybean_YellowMosaic_cluster_42
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (38).jpg,soybean_Soybean_YellowMosaic_cluster_43
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (39).jpg,soybean_Soybean_YellowMosaic_cluster_44
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (4).jpg,soybean_Soybean_YellowMosaic_cluster_45
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (40).jpg,soybean_Soybean_YellowMosaic_cluster_46
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (41).jpg,soybean_Soybean_YellowMosaic_cluster_47
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (42).jpg,soybean_Soybean_YellowMosaic_cluster_48
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (43).jpg,soybean_Soybean_YellowMosaic_cluster_49
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (44).jpg,soybean_Soybean_YellowMosaic_cluster_50
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (45).jpg,soybean_Soybean_YellowMosaic_cluster_51
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (46).jpg,soybean_Soybean_YellowMosaic_cluster_52
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (47).jpg,soybean_Soybean_YellowMosaic_cluster_53
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (48).jpg,soybean_Soybean_YellowMosaic_cluster_54
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (49).jpg,soybean_Soybean_YellowMosaic_cluster_55
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (5).jpg,soybean_Soybean_YellowMosaic_cluster_56
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (50).jpg,soybean_Soybean_YellowMosaic_cluster_57
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (51).jpg,soybean_Soybean_YellowMosaic_cluster_58
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (52).jpg,soybean_Soybean_YellowMosaic_cluster_59
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (53).jpg,soybean_Soybean_YellowMosaic_cluster_60
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (54).jpg,soybean_Soybean_YellowMosaic_cluster_61
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (55).jpg,soybean_Soybean_YellowMosaic_cluster_62
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (56).jpg,soybean_Soybean_YellowMosaic_cluster_63
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (57).jpg,soybean_Soybean_YellowMosaic_cluster_64
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (58).jpg,soybean_Soybean_YellowMosaic_cluster_65
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (59).jpg,soybean_Soybean_YellowMosaic_cluster_66
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (6).jpg,soybean_Soybean_YellowMosaic_cluster_67
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (60).jpg,soybean_Soybean_YellowMosaic_cluster_68
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (61).jpg,soybean_Soybean_YellowMosaic_cluster_69
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (62).jpg,soybean_Soybean_YellowMosaic_cluster_70
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (63).jpg,soybean_Soybean_YellowMosaic_cluster_71
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (64).jpg,soybean_Soybean_YellowMosaic_cluster_72
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (65).jpg,soybean_Soybean_YellowMosaic_cluster_73
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (66).jpg,soybean_Soybean_YellowMosaic_cluster_74
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (67).jpg,soybean_Soybean_YellowMosaic_cluster_75
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (68).jpg,soybean_Soybean_YellowMosaic_cluster_76
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (69).jpg,soybean_Soybean_YellowMosaic_cluster_77
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (7).jpg,soybean_Soybean_YellowMosaic_cluster_78
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (70).jpg,soybean_Soybean_YellowMosaic_cluster_79
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (71).jpg,soybean_Soybean_YellowMosaic_cluster_80
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (72).jpg,soybean_Soybean_YellowMosaic_cluster_81
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (73).jpg,soybean_Soybean_YellowMosaic_cluster_82
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (74).jpg,soybean_Soybean_YellowMosaic_cluster_83
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (75).jpg,soybean_Soybean_YellowMosaic_cluster_84
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (76).jpg,soybean_Soybean_YellowMosaic_cluster_85
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (77).jpg,soybean_Soybean_YellowMosaic_cluster_86
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (78).jpg,soybean_Soybean_YellowMosaic_cluster_87
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (79).jpg,soybean_Soybean_YellowMosaic_cluster_88
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (8).jpg,soybean_Soybean_YellowMosaic_cluster_89
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (80).jpg,soybean_Soybean_YellowMosaic_cluster_90
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (81).jpg,soybean_Soybean_YellowMosaic_cluster_91
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (82).jpg,soybean_Soybean_YellowMosaic_cluster_92
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (83).jpg,soybean_Soybean_YellowMosaic_cluster_93
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (84).jpg,soybean_Soybean_YellowMosaic_cluster_94
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (85).jpg,soybean_Soybean_YellowMosaic_cluster_95
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (86).jpg,soybean_Soybean_YellowMosaic_cluster_96
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (87).jpg,soybean_Soybean_YellowMosaic_cluster_97
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (88).jpg,soybean_Soybean_YellowMosaic_cluster_98
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (89).jpg,soybean_Soybean_YellowMosaic_cluster_99
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (9).jpg,soybean_Soybean_YellowMosaic_cluster_100
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (90).jpg,soybean_Soybean_YellowMosaic_cluster_101
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (91).jpg,soybean_Soybean_YellowMosaic_cluster_102
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (92).jpg,soybean_Soybean_YellowMosaic_cluster_103
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (93).jpg,soybean_Soybean_YellowMosaic_cluster_104
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (94).jpg,soybean_Soybean_YellowMosaic_cluster_105
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (95).jpg,soybean_Soybean_YellowMosaic_cluster_106
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (96).jpg,soybean_Soybean_YellowMosaic_cluster_107
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (97).jpg,soybean_Soybean_YellowMosaic_cluster_108
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (98).jpg,soybean_Soybean_YellowMosaic_cluster_109
+soybean,Soybean_YellowMosaic,raw/soybean/Yellow Mosaic/YM (99).jpg,soybean_Soybean_YellowMosaic_cluster_110
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (1).bmp,soybean_Soybean_BacterialBlight_cluster_1
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (1).jpg,soybean_Soybean_BacterialBlight_cluster_2
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (10).bmp,soybean_Soybean_BacterialBlight_cluster_3
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (10).jpg,soybean_Soybean_BacterialBlight_cluster_4
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (11).jpg,soybean_Soybean_BacterialBlight_cluster_5
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (12).bmp,soybean_Soybean_BacterialBlight_cluster_6
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (12).jpg,soybean_Soybean_BacterialBlight_cluster_7
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (13).bmp,soybean_Soybean_BacterialBlight_cluster_8
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (13).jpg,soybean_Soybean_BacterialBlight_cluster_9
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (14).bmp,soybean_Soybean_BacterialBlight_cluster_10
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (15).bmp,soybean_Soybean_BacterialBlight_cluster_11
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (15).jpg,soybean_Soybean_BacterialBlight_cluster_12
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (16).bmp,soybean_Soybean_BacterialBlight_cluster_13
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (17).bmp,soybean_Soybean_BacterialBlight_cluster_14
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (18).bmp,soybean_Soybean_BacterialBlight_cluster_15
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (18).jpg,soybean_Soybean_BacterialBlight_cluster_16
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (19).jpg,soybean_Soybean_BacterialBlight_cluster_17
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (2).bmp,soybean_Soybean_BacterialBlight_cluster_18
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (2).jpg,soybean_Soybean_BacterialBlight_cluster_19
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (27).jpg,soybean_Soybean_BacterialBlight_cluster_20
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (28).bmp,soybean_Soybean_BacterialBlight_cluster_21
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (28).jpg,soybean_Soybean_BacterialBlight_cluster_22
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (29).jpg,soybean_Soybean_BacterialBlight_cluster_23
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (3).jpg,soybean_Soybean_BacterialBlight_cluster_24
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (30).jpg,soybean_Soybean_BacterialBlight_cluster_25
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (31).jpg,soybean_Soybean_BacterialBlight_cluster_26
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (32).jpg,soybean_Soybean_BacterialBlight_cluster_27
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (33).jpg,soybean_Soybean_BacterialBlight_cluster_28
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (34).jpg,soybean_Soybean_BacterialBlight_cluster_29
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (36).jpg,soybean_Soybean_BacterialBlight_cluster_30
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (37).jpg,soybean_Soybean_BacterialBlight_cluster_31
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (38).jpg,soybean_Soybean_BacterialBlight_cluster_32
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (39).jpg,soybean_Soybean_BacterialBlight_cluster_33
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (4).jpg,soybean_Soybean_BacterialBlight_cluster_34
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (40).jpg,soybean_Soybean_BacterialBlight_cluster_35
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (41).jpg,soybean_Soybean_BacterialBlight_cluster_36
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (42).jpg,soybean_Soybean_BacterialBlight_cluster_37
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (43).jpg,soybean_Soybean_BacterialBlight_cluster_38
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (44).jpg,soybean_Soybean_BacterialBlight_cluster_39
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (45).jpg,soybean_Soybean_BacterialBlight_cluster_40
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (46).jpg,soybean_Soybean_BacterialBlight_cluster_41
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (47).jpg,soybean_Soybean_BacterialBlight_cluster_42
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (48).jpg,soybean_Soybean_BacterialBlight_cluster_43
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (49).jpg,soybean_Soybean_BacterialBlight_cluster_44
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (5).jpg,soybean_Soybean_BacterialBlight_cluster_45
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (50).jpg,soybean_Soybean_BacterialBlight_cluster_46
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (6).bmp,soybean_Soybean_BacterialBlight_cluster_47
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (8).jpg,soybean_Soybean_BacterialBlight_cluster_48
+soybean,Soybean_BacterialBlight,raw/soybean/bacterial_blight/bb (9).jpg,soybean_Soybean_BacterialBlight_cluster_49
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (1).JPG,soybean_Soybean_BrownSpot_cluster_1
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (1).bmp,soybean_Soybean_BrownSpot_cluster_2
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (10).JPG,soybean_Soybean_BrownSpot_cluster_3
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (10).bmp,soybean_Soybean_BrownSpot_cluster_4
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (11).JPG,soybean_Soybean_BrownSpot_cluster_5
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (11).bmp,soybean_Soybean_BrownSpot_cluster_6
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (12).JPG,soybean_Soybean_BrownSpot_cluster_7
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (12).bmp,soybean_Soybean_BrownSpot_cluster_8
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (13).JPG,soybean_Soybean_BrownSpot_cluster_9
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (14).JPG,soybean_Soybean_BrownSpot_cluster_10
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (15).JPG,soybean_Soybean_BrownSpot_cluster_11
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (15).bmp,soybean_Soybean_BrownSpot_cluster_12
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (16).JPG,soybean_Soybean_BrownSpot_cluster_13
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (17).JPG,soybean_Soybean_BrownSpot_cluster_14
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (17).bmp,soybean_Soybean_BrownSpot_cluster_15
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (18).JPG,soybean_Soybean_BrownSpot_cluster_16
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (18).bmp,soybean_Soybean_BrownSpot_cluster_17
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (19).JPG,soybean_Soybean_BrownSpot_cluster_18
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (2).jpg,soybean_Soybean_BrownSpot_cluster_19
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (20).jpg,soybean_Soybean_BrownSpot_cluster_20
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (22).jpg,soybean_Soybean_BrownSpot_cluster_21
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (23).jpg,soybean_Soybean_BrownSpot_cluster_22
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (25).bmp,soybean_Soybean_BrownSpot_cluster_23
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (26).bmp,soybean_Soybean_BrownSpot_cluster_24
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (28).bmp,soybean_Soybean_BrownSpot_cluster_25
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (39).bmp,soybean_Soybean_BrownSpot_cluster_26
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (4).bmp,soybean_Soybean_BrownSpot_cluster_27
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (4).jpg,soybean_Soybean_BrownSpot_cluster_28
+soybean,Soybean_BrownSpot,raw/soybean/brown_spot/bs (40).bmp,soybean_Soybean_BrownSpot_cluster_29
+soybean,Soybean_Crestamento,raw/soybean/crestamento/1.jpg,soybean_Soybean_Crestamento_cluster_1
+soybean,Soybean_Crestamento,raw/soybean/crestamento/2.JPG,soybean_Soybean_Crestamento_cluster_2
+soybean,Soybean_Crestamento,raw/soybean/crestamento/3.JPG,soybean_Soybean_Crestamento_cluster_3
+soybean,Soybean_Crestamento,raw/soybean/crestamento/4.jpg,soybean_Soybean_Crestamento_cluster_4
+soybean,Soybean_Crestamento,raw/soybean/crestamento/5.jpg,soybean_Soybean_Crestamento_cluster_5
+soybean,Soybean_Rust,raw/soybean/ferrugen/DSC_0006.jpg,soybean_Soybean_Rust_cluster_1
+soybean,Soybean_Rust,raw/soybean/ferrugen/DSC_0009.jpg,soybean_Soybean_Rust_cluster_2
+soybean,Soybean_Rust,raw/soybean/ferrugen/DSC_0015.jpg,soybean_Soybean_Rust_cluster_3
+soybean,Soybean_Rust,raw/soybean/ferrugen/DSC_0016.jpg,soybean_Soybean_Rust_cluster_4
+soybean,Soybean_Rust,raw/soybean/ferrugen/DSC_0030.jpg,soybean_Soybean_Rust_cluster_5
+soybean,Soybean_Rust,raw/soybean/ferrugen/DSC_0136.jpg,soybean_Soybean_Rust_cluster_6
+soybean,Soybean_Rust,raw/soybean/ferrugen/DSC_0139.jpg,soybean_Soybean_Rust_cluster_7
+soybean,Soybean_Rust,raw/soybean/ferrugen/DSC_0140.jpg,soybean_Soybean_Rust_cluster_8
+soybean,Soybean_Rust,raw/soybean/ferrugen/DSC_0148.jpg,soybean_Soybean_Rust_cluster_9
+soybean,Soybean_Rust,raw/soybean/ferrugen/DSC_0169.jpg,soybean_Soybean_Rust_cluster_10
+soybean,Soybean_Rust,raw/soybean/ferrugen/DSC_0170.jpg,soybean_Soybean_Rust_cluster_11
+soybean,Soybean_Rust,raw/soybean/ferrugen/DSC_0172.jpg,soybean_Soybean_Rust_cluster_12
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/DSC_0055.jpg,soybean_Soybean_PowderyMildew_cluster_1
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/DSC_0078.jpg,soybean_Soybean_PowderyMildew_cluster_2
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/DSC_0191.jpg,soybean_Soybean_PowderyMildew_cluster_3
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/DSC_0209.jpg,soybean_Soybean_PowderyMildew_cluster_4
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/DSC_0219.jpg,soybean_Soybean_PowderyMildew_cluster_5
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/DSC_0226.jpg,soybean_Soybean_PowderyMildew_cluster_6
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/OidioCVGc.jpg,soybean_Soybean_PowderyMildew_cluster_7
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/Oídio.jpg,soybean_Soybean_PowderyMildew_cluster_8
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/aug_DSC_0191.jpg,soybean_Soybean_PowderyMildew_cluster_9
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/aug_DSC_0219.jpg,soybean_Soybean_PowderyMildew_cluster_10
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/aug_OidioCVGc.jpg,soybean_Soybean_PowderyMildew_cluster_11
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/aug_Oídio.jpg,soybean_Soybean_PowderyMildew_cluster_12
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/aug_aug_DSC_0210.jpg,soybean_Soybean_PowderyMildew_cluster_13
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/aug_aug_DSC_0219.jpg,soybean_Soybean_PowderyMildew_cluster_14
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/aug_aug_DSC_0231.jpg,soybean_Soybean_PowderyMildew_cluster_15
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/aug_aug_OidioCVGc.jpg,soybean_Soybean_PowderyMildew_cluster_16
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/aug_aug_Oídio.jpg,soybean_Soybean_PowderyMildew_cluster_17
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/aug_aug_aug_DSC_0071.jpg,soybean_Soybean_PowderyMildew_cluster_18
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/aug_aug_aug_DSC_0217.jpg,soybean_Soybean_PowderyMildew_cluster_19
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/aug_aug_aug_DSC_0219.jpg,soybean_Soybean_PowderyMildew_cluster_20
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/aug_aug_aug_DSC_0226.jpg,soybean_Soybean_PowderyMildew_cluster_21
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/aug_aug_aug_OidioCVGc.jpg,soybean_Soybean_PowderyMildew_cluster_22
+soybean,Soybean_PowderyMildew,raw/soybean/powdery_mildew/aug_aug_aug_Oídio.jpg,soybean_Soybean_PowderyMildew_cluster_23
+soybean,Soybean_Septoria,raw/soybean/septoria/DSC_0073.jpg,soybean_Soybean_Septoria_cluster_1
+soybean,Soybean_Septoria,raw/soybean/septoria/DSC_0079.jpg,soybean_Soybean_Septoria_cluster_2
+soybean,Soybean_Septoria,raw/soybean/septoria/DSC_0081.jpg,soybean_Soybean_Septoria_cluster_3
+soybean,Soybean_Septoria,raw/soybean/septoria/SeptoriaInicio.JPG,soybean_Soybean_Septoria_cluster_4
+soybean,Soybean_Septoria,raw/soybean/septoria/Septoriab.jpg,soybean_Soybean_Septoria_cluster_5
+soybean,Soybean_Septoria,raw/soybean/septoria/Septoriac.jpg,soybean_Soybean_Septoria_cluster_6
+soybean,Soybean_Septoria,raw/soybean/septoria/Septoriaf.jpg,soybean_Soybean_Septoria_cluster_7
+soybean,Soybean_Septoria,raw/soybean/septoria/Septoriag.jpg,soybean_Soybean_Septoria_cluster_8
+soybean,Soybean_Septoria,raw/soybean/septoria/Septoriah.jpg,soybean_Soybean_Septoria_cluster_9
+soybean,Soybean_Septoria,raw/soybean/septoria/Septoriai.jpg,soybean_Soybean_Septoria_cluster_10
+soybean,Soybean_Septoria,raw/soybean/septoria/septoria2cvgb.jpg,soybean_Soybean_Septoria_cluster_11
