@@ -2,7 +2,7 @@
 """
 Experiments for "An Explainable AI Framework for Automated Legume Crop Disease
 Detection" (Norbert Apandago).  Implements thesis Sections 3.3-3.4, 3.5, 3.6,
-3.8, 3.9a, 3.10.1 and 3.11 / Table 3.4a, nothing more.
+3.8, 3.9a, 3.10.1 and 3.11 / Table 3.11, nothing more.
 
 Stages (run in this order, each one is resumable, finished runs are skipped):
   prep    build the 14-class table from the audit CSVs, cluster-aware 85/15 split,
@@ -33,7 +33,7 @@ CLASSES = [
 NC = len(CLASSES)
 CROP_OF = {c: c.split("_")[0] for c in CLASSES}
 CROPS = ["Soybean", "Groundnut", "Bean"]
-EXPECTED = {  # Table 3.2a / data_manifest.json, 13,528 images in total
+EXPECTED = {  # Table 3.3 / data_manifest.json, 13,528 images in total
     "Soybean_BacterialBlight": 49, "Soybean_BrownSpot": 29, "Soybean_PowderyMildew": 23,
     "Soybean_SuddenDeathSyndrome": 110, "Soybean_YellowMosaic": 110,
     "Groundnut_EarlyLeafSpot": 2373, "Groundnut_LateLeafSpot": 2393,
@@ -116,7 +116,7 @@ def cmd_prep(a):
     counts = df.controlled_class.value_counts().to_dict()
     bad = {c: (counts.get(c, 0), n) for c, n in EXPECTED.items() if counts.get(c, 0) != n}
     if bad and not a.skip_check:
-        sys.exit(f"Class counts differ from Table 3.2a (found, expected): {bad}")
+        sys.exit(f"Class counts differ from Table 3.3 (found, expected): {bad}")
     df["file"] = [resolve(p, dirs[s]) for p, s in zip(df.path, df.source)]
     miss = df.file.isna().sum()
     if miss:
@@ -194,7 +194,7 @@ def epoch_indices(y, idx, rng):
 
 _AUG = {}
 def augment(img):
-    """Table 3.2b, applied independently with its own probability. img: float32 [0,1]."""
+    """Table 3.5, applied independently with its own probability. img: float32 [0,1]."""
     import tensorflow as tf
     from tensorflow.keras import layers as L
     if not _AUG:
@@ -229,7 +229,7 @@ def build_model(name, pretrained=True):
     from tensorflow import keras
     L = keras.layers
     inp = keras.Input((IMG, IMG, 3))
-    if name == "custom":                                         # Table 3.3
+    if name == "custom":                                         # Table 3.6
         x = inp
         for f in (32, 64, 128, 256):
             for _ in range(2):
@@ -249,7 +249,7 @@ def build_model(name, pretrained=True):
     x = L.Dense(256, activation="relu")(x)
     return keras.Model(inp, L.Dense(NC, activation="softmax", dtype="float32")(x), name=name)
 
-def unfreeze(model, name):                                       # Table 3.3a, Phase 2
+def unfreeze(model, name):                                       # Table 3.7, Phase 2
     from tensorflow import keras
     base = [l for l in model.layers if isinstance(l, keras.Model)][0]
     base.trainable = True
@@ -267,9 +267,9 @@ def unfreeze(model, name):                                       # Table 3.3a, P
 def compile_model(model, name, lr):
     from tensorflow import keras
     if name == "custom":
-        opt = keras.optimizers.Adam(lr)                           # Table 3.4
+        opt = keras.optimizers.Adam(lr)                           # Table 3.8
     else:
-        try: opt = keras.optimizers.AdamW(lr, weight_decay=1e-4)  # Table 3.3a weight decay 1e-4
+        try: opt = keras.optimizers.AdamW(lr, weight_decay=1e-4)  # Table 3.7 weight decay 1e-4
         except AttributeError: opt = keras.optimizers.Adam(lr)
     model.compile(opt, "sparse_categorical_crossentropy", metrics=["accuracy"])
 
