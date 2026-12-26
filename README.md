@@ -14,11 +14,11 @@ All files are in the top folder.
 | `explain.py`, `iou_analysis.py` | Grad-CAM and LIME analysis, and overlap with annotated lesions |
 | `*_cell*.py` | The notebook cells used to launch the longer runs on Kaggle |
 | `*_cluster_assignments.csv`, `*_near_dup_log.csv`, `data_manifest.json`, `manifest_table_3_2a.csv`, `excluded_classes.csv` | Audit outputs. The manifest file name keeps the old table number from an earlier draft; it is Table 3.3 in the final dissertation |
-| `explain_sample.json`, `annotations_Norbert_Apandago.json`, `annotate_v2.html`, `iou_per_image.csv`, `iou_summary.json` | The 90-image explanation sample, lesion annotations, annotation tool and overlap results |
+| `explain_sample.json`, `annotations_Norbert_Apandago.json`, `iou_per_image.csv`, `iou_summary.json` | The 90-image explanation sample, lesion annotations, annotation tool and overlap results |
 | `RUNBOOK.md` | Step-by-step run instructions |
 
 ## Data
-The images are **not** included. They come from three public Kaggle collections (bean, groundnut and soybean leaf images, listed in Table 3.3 of the dissertation). Download them from Kaggle under their own licences and pass the folders to `prep`.
+The images are **not** included (and the annotation tool, which embeds the leaf photos, is not published either; `explain.py sample` rebuilds it from your own copy of the data). They come from three public Kaggle collections (bean, groundnut and soybean leaf images, listed in Table 3.3 of the dissertation). Download them from Kaggle under their own licences and pass the folders to `prep`.
 
 ## Run order
 ```
